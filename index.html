@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Light</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="body">
+    <div class="light">
+        <img src="cboff.png" alt="" id="photo">
+        <div class="switch"  >
+            <div class="btn" id="btn" onclick="change()"></div>
+        </div>
+    </div>
+    <audio src="click (1).mp3" id="audio" autostart="false"></audio>
+    <script>
+        let btn = document.getElementById('btn');
+        let photo = document.getElementById('photo');
+        let body = document.getElementById('body');
+        let audio = document.getElementById('audio');
+       
+            let light = false;
+
+            function change () {
+                 body.classList.toggle('on');
+                audio.play();
+
+                if(light==false) {
+                    photo.setAttribute("src", "cbon.png");
+                    light = true;
+                    // btn.innerHTML = "Turn Off";
+                }
+                else {
+                    photo.setAttribute("src", "cboff.png");
+                    light = false;
+                    // btn.innerHTML = "Turn On";
+                }
+
+            }
+
+    </script>
+
+</body>
+
+</html>
